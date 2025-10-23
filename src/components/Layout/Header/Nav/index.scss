@@ -1,0 +1,25 @@
+.navList {
+  border-radius: 100px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--Style-45, rgba(255, 255, 255, 0.15));
+  box-shadow: 0 0 12px 0 rgba(0, 0, 0, 0.06);
+  padding: 9px 23px;
+  @include frsc;
+  gap: 40px;
+  .navItem {
+    color: var(--Text-Tokens-text-tertiary, #6f6f6f);
+    /* Roboto/text base/16px: Regular */
+    font-family: Roboto;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px; /* 137.5% */
+    cursor: pointer;
+    &.active {
+      font-weight: 500;
+    }
+    &:hover {
+      font-weight: 500;
+    }
+  }
+}

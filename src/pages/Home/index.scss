@@ -1,0 +1,7 @@
+.pageHome {
+  @include fcsc;
+  gap: 40px;
+  > .contentWrapper {
+    width: 100%;
+  }
+}

@@ -1,0 +1,13 @@
+@import "@styles/mixins";
+.pLoading {
+  @include frcc;
+  .loading-spinner {
+    // width: var(--spacing-16,16px);
+    // height: var(--spacing-16,16px);
+    // border-radius: 50%;
+    // border: 2px solid var(--layer-tokens-layer-primary, #fff);
+    // border-top: 2px solid var(--icon-tokens-icon-primary, #161616);
+    // animation: spin 1s linear infinite;
+    @include pSpiner;
+  }
+}

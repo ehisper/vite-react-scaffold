@@ -1,0 +1,72 @@
+.pDialog {
+  border-radius: var(--Radius-radius-m, 8px);
+  background: var(--Layer-Tokens-layer-primary, #fff);
+  width: 528px;
+  padding: 24px;
+  @include fcss;
+  gap: 32px;
+  position: relative;
+  .pClose {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+  }
+  main {
+    @include fcss;
+    gap: 24px;
+    width: 100%;
+    h2 {
+      color: var(--Text-Tokens-text-primary, #161616);
+
+      /* Roboto/h4 */
+      font-family: Roboto;
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 28px; /* 140% */
+      letter-spacing: 0.16px;
+      text-transform: capitalize;
+    }
+  }
+  footer {
+    width: 100%;
+    .PButton {
+      width: 100%;
+      height: 40px;
+    }
+  }
+}
+
+@mixin taskItemList {
+  width: 100%;
+  @include fcss;
+  gap: 12px;
+  .item {
+    width: 100%;
+    border-radius: var(--Spacing-8px, 8px);
+    border: 1px solid var(--Border-Tokens-border--primary, #e0e0e0);
+    padding: 0 19px;
+    height: 68px;
+    @include frbc;
+
+    &.done {
+      border: 0;
+      background: var(--Layer-Tokens-layer-on-primary, #f9f9f9);
+    }
+    .itemInfo {
+      @include frsc;
+    }
+    .itemStatus {
+      .iconfont {
+        font-size: 20px;
+        color: #fd732e;
+      }
+      .pLoading {
+        padding: 2px;
+        .loading-spinner {
+          @include pSpiner(16px, 16px, 1.5px, #fd732e);
+        }
+      }
+    }
+  }
+}

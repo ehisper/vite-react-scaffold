@@ -1,0 +1,6 @@
+@import "@styles/reset.css";
+@import "@styles/vars.scss";
+@import "loaders.css/loaders.min.css";
+html::-webkit-scrollbar {
+  display: none;
+}

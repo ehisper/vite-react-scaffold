@@ -1,0 +1,24 @@
+.layoutHeader {
+  --aside-width: 400px;
+  @include frcc;
+  > .con {
+    height: var(--pHeader-height);
+    width: var(--pHeader-width);
+    @include frbc;
+    .logoWrapper,
+    .conntectBtnWrapper {
+      width: var(--aside-width);
+      @include frsc;
+      cursor: pointer;
+    }
+    .logoWrapper {
+      > img {
+        width: 135px;
+      }
+    }
+    .conntectBtnWrapper {
+      @include frsc;
+      flex-direction: row-reverse;
+    }
+  }
+}

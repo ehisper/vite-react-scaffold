@@ -1,0 +1,70 @@
+.pAlert {
+  @include frss;
+  border-radius: var(--units-unit-sm, 12px);
+  padding: var(--units-unit-sm, 12px);
+  width: 342px;
+  gap: 16px;
+  &.suc {
+    // border-radius: var(--units-unit-md, 16px);
+    background: var(--colors-base-success-50, #e8faf0);
+    .iconfont {
+      color: #17c964;
+    }
+    .txtWrapper {
+      color: var(--colors-base-success, #17c964);
+    }
+  }
+  &.error {
+    background: var(--colors-base-danger-50, #fee7ef);
+    .iconfont {
+      color: #f31260;
+    }
+    .txtWrapper {
+      color: var(--colors-base-danger-foreground, #f31260);
+    }
+  }
+  &.info {
+    background: var(--colors-base-primary-50, #e6f1fe);
+    .iconfont {
+      color: #006FEE;
+    }
+    .txtWrapper {
+      color: var(--colors-base-primary, #006FEE);
+    }
+  }
+  .loadingWrapper {
+    margin-top: 2px;
+    margin-left: 2px;
+    width: 20px;
+    height: 20px;
+    @include frcc;
+  }
+
+  .iconfont {
+    font-size: 24px;
+  }
+
+  .txtWrapper {
+    @include fcss;
+    gap: 4px;
+    .pAlertTit {
+      /* Roboto/text base/16px: Medium */
+      font-family: Roboto;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 22px; /* 137.5% */
+      &.middleTit {
+        line-height: 24px;
+      }
+    }
+    .pAlertDesc {
+      /* Roboto/text sm/14px: Regular */
+      font-family: Roboto;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 18px; /* 128.571% */
+    }
+  }
+}

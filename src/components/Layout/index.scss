@@ -1,0 +1,8 @@
+.pageContentWrapper {
+  @include frcs;
+  padding: 32px 0;
+  background: #f7f2e9;
+  .pageContent {
+    width: var(--pContent-width);
+  }
+}

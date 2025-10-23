@@ -1,0 +1,55 @@
+// just use on PC
+@media (min-width: 768px) {
+  .pPagination {
+    @include frsc;
+    gap: 8px;
+    .prevBtn,
+    .nextBtn,
+    .pageItem {
+      width: 24px !important;
+      height: 24px;
+      .iconfont {
+        font-size: 18px;
+      }
+    }
+    .prevBtn {
+      .iconfont {
+        transform: rotate(90deg);
+      }
+    }
+    .nextBtn {
+      .iconfont {
+        transform: rotate(-90deg);
+      }
+    }
+    .ellipsis {
+      color: var(--Text-Tokens-text-tertiary, #6f6f6f);
+    }
+    button.PButton.primary.pageItem {
+      text-align: center;
+      @include frcc;
+      color: var(--Text-Tokens-text-tertiary, #6f6f6f);
+      background: transparent;
+      text-align: center;
+
+      /* Roboto/text xs/12px: Medium */
+      font-family: Roboto;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 125%; /* 15px */
+      padding: 0 !important;
+
+      .btnText {
+        color: var(--Text-Tokens-text-tertiary, #6f6f6f);
+      }
+      &.active {
+        border-radius: 4px;
+        background: var(--Layer-Tokens-layer-on-primary-selected, #ececec);
+        .btnText {
+          color: var(--Text-Tokens-text-primary, #161616);
+        }
+      }
+    }
+  }
+}

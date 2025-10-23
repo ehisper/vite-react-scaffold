@@ -1,0 +1,73 @@
+@import "@styles/mixins.scss";
+@import "@styles/flex";
+@import "../pDialog.scss";
+
+.engageDialog {
+  main {
+    .itemList {
+      @include taskItemList;
+      .item {
+        cursor: pointer;
+        .itemInfo {
+          gap: 16px;
+          > img {
+            width: 36px;
+          }
+          .desc {
+            overflow: hidden;
+            color: var(--Text-headline, #0a1214);
+            text-overflow: ellipsis;
+            /* Roboto/text base/16px: Medium */
+            font-family: Roboto;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 22px; /* 137.5% */
+          }
+        }
+      }
+    }
+    // .itemList {
+    //   width: 100%;
+    //   @include fcss;
+    //   gap: 12px;
+    //   .item {
+    //     width: 100%;
+    //     border-radius: var(--Spacing-8px, 8px);
+    //     border: 1px solid var(--Border-Tokens-border--primary, #e0e0e0);
+    //     padding: 0 19px;
+    //     height: 68px;
+    //     @include frbc;
+    //     cursor: pointer;
+    //     &.done {
+    //       border: 0;
+    //       background: var(--Layer-Tokens-layer-on-primary, #f9f9f9);
+    //     }
+    //     .itemInfo {
+    //       @include frsc;
+    //       gap: 16px;
+    //       > img {
+    //         width: 36px;
+    //       }
+    //       .desc {
+    //         overflow: hidden;
+    //         color: var(--Text-headline, #0a1214);
+    //         text-overflow: ellipsis;
+    //         /* Roboto/text base/16px: Medium */
+    //         font-family: Roboto;
+    //         font-size: 16px;
+    //         font-style: normal;
+    //         font-weight: 500;
+    //         line-height: 22px; /* 137.5% */
+    //       }
+    //     }
+    //     .itemStatus {
+    //       .iconfont {
+    //         font-size: 20px;
+    //         color: #fd732e;
+    //       }
+    //     }
+    //   }
+    // }
+  }
+}
